@@ -34,3 +34,8 @@ src/
   MuseIntro.tsx # animated title card component
 remotion.config.ts
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE). Fork it, adapt the compositions, and use them
+in your own video projects.
